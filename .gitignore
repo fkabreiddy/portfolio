@@ -26,4 +26,4 @@ dist-ssr
 pnpm-lock.yaml
 yarn.lock
 package-lock.json
-bun.lockb
+bun.lockbdist-ssr
