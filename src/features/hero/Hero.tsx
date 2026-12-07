@@ -1,4 +1,5 @@
 import { ContactLinks } from "./ContactLinks";
+import { ResumeDownload } from "./ResumeDownload";
 
 import { siteConfig } from "@/config/site";
 import { getAge } from "@/lib/date";
@@ -22,6 +23,7 @@ export function Hero() {
         {currentRole.summary}.
       </p>
       <ContactLinks />
+      <ResumeDownload />
     </header>
   );
 }

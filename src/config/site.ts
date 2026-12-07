@@ -21,6 +21,10 @@ export const siteConfig = {
     instagram: "https://www.instagram.com/fka.breiddy/",
     email: "srbreiddy@gmail.com",
   },
+  resume: [
+    { lang: "en", label: "English", href: "/cv/Breiddy_Cruz_Garcia_CV_EN.pdf" },
+    { lang: "es", label: "Español", href: "/cv/Breiddy_Cruz_Garcia_CV_ES.pdf" },
+  ],
 } as const;
 
 export type SiteConfig = typeof siteConfig;
