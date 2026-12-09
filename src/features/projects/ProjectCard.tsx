@@ -1,7 +1,7 @@
 import type { Project } from "./project.types";
 
 import { memo } from "react";
-import { Github, Images } from "lucide-react";
+import { ExternalLink, Github, Images } from "lucide-react";
 
 interface ProjectCardProps {
   project: Project;
@@ -86,6 +86,17 @@ export const ProjectCard = memo(function ProjectCard({
             >
               <Github aria-hidden="true" size={14} />
               Source code
+            </a>
+          )}
+          {project.liveUrl && (
+            <a
+              className="inline-flex items-center gap-1.5 text-blue-500 underline underline-offset-2 hover:text-blue-400"
+              href={project.liveUrl}
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <ExternalLink aria-hidden="true" size={14} />
+              {project.liveLabel ?? "Live site"}
             </a>
           )}
           {project.images.length > 0 && (
