@@ -7,6 +7,32 @@ const img = (folder: string, file: string, alt: string) => ({
 
 export const projects: readonly Project[] = [
   {
+    slug: "ephemessage",
+    name: "Ephemessage",
+    year: 2026,
+    description:
+      "An ephemeral chat app published on Google Play. No sign-up: create a room with a unique code, share it and chat anonymously with text, images and voice notes. Rooms self-destruct when their timer runs out. I built both the React Native mobile app and the ASP.NET Core real-time API.",
+    tags: [
+      "React Native",
+      "Expo",
+      "TypeScript",
+      "ASP.NET Core",
+      "SignalR",
+      "PostgreSQL",
+      "Redis",
+      "Docker",
+    ],
+    liveUrl:
+      "https://play.google.com/store/apps/details?id=com.chatefimero.com",
+    liveLabel: "Google Play",
+    images: [
+      {
+        src: "/static/images/ephemessage/cover.webp",
+        alt: "Ephemessage app icon and tagline",
+      },
+    ],
+  },
+  {
     slug: "serpentine",
     name: "Serpentine",
     year: 2025,
